@@ -310,3 +310,6 @@
 [submodule "packages/module-calendar"]
 	path = packages/module-calendar
 	url = https://github.com/RoxaVN/module-calendar.git
+[submodule "packages/module-booking"]
+	path = packages/module-booking
+	url = https://github.com/RoxaVN/module-booking.git

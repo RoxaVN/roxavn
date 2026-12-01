@@ -43,6 +43,7 @@
     "packages/module-wager",
     "packages/plugin-asset-template",
     "packages/module-order",
+    "packages/module-booking",
     "packages/module-skill",
     "packages/module-timesheet",
     "packages/module-organization",
