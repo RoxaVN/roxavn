@@ -313,3 +313,6 @@
 [submodule "packages/module-booking"]
 	path = packages/module-booking
 	url = https://github.com/RoxaVN/module-booking.git
+[submodule "packages/module-wallet"]
+	path = packages/module-wallet
+	url = https://github.com/RoxaVN/module-wallet.git
