@@ -316,3 +316,6 @@
 [submodule "packages/module-wallet"]
 	path = packages/module-wallet
 	url = https://github.com/RoxaVN/module-wallet.git
+[submodule "packages/module-learning"]
+	path = packages/module-learning
+	url = https://github.com/RoxaVN/module-learning.git
