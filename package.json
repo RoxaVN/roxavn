@@ -117,7 +117,7 @@
     "packages/plugin-ui-editor-export"
   ],
   "devDependencies": {
-    "@biomejs/biome": "^2.3.5",
+    "@biomejs/biome": "2.6.12",
     "@release-it/conventional-changelog": "^11.0.1",
     "release-it": "^20.2.1"
   },
