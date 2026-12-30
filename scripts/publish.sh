@@ -59,7 +59,7 @@ folders=(
     "packages/plugin-identity-totp"
     "packages/plugin-auth-two-factor-totp"
     "packages/plugin-reauth-password"
-    "packages/plugin-payment"
+    # "packages/plugin-payment"
     # "packages/plugin-payment-web3"
     "packages/plugin-project-notification"
     "packages/plugin-project-message"
@@ -117,7 +117,7 @@ for dir in "${folders[@]}"; do
         # npx roxavn migration:up
         # npx roxavn sync
         # npm run build
-        npx release-it -c ../../.release-it.json --ci minor
+        npx release-it --npm.skipChecks -c ../../.release-it.json --ci minor
         cd - > /dev/null
     else
         echo "⚠️ Folder not found: $dir"
