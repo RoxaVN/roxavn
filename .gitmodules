@@ -319,3 +319,6 @@
 [submodule "packages/module-learning"]
 	path = packages/module-learning
 	url = https://github.com/RoxaVN/module-learning.git
+[submodule "packages/plugin-learning-exam"]
+	path = packages/plugin-learning-exam
+	url = https://github.com/RoxaVN/plugin-learning-exam.git
